@@ -82,3 +82,20 @@
     gap: 30px;
   }
 }
+
+.flowchart-image {
+  width: 100%;
+  margin-top: 35px;
+  padding: 20px;
+  background: #fffdf8;
+  border: 1px solid #ded8ce;
+  box-sizing: border-box;
+  overflow: auto;
+}
+
+.flowchart-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
