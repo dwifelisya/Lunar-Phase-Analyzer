@@ -57,7 +57,7 @@ if (button && nav) {
 
     const textureLoader = new THREE.TextureLoader();
     textureLoader.load(
-      'assets/moon_texture.jpg.webp',
+      'moon_texture.jpg.webp',
       texture => {
         texture.encoding = THREE.sRGBEncoding;
         texture.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
