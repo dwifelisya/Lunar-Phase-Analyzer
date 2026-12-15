@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Lunar Phase Analyzer — explore lunar phases through 3D visualization, astronomical data, and machine learning.">
+  <meta name="theme-color" content="#f4f0e8">
+  <title>Lunar Phase Analyzer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Lunar Phase Analyzer home">
+      <span class="brand-mark">☾</span>
+      <span>LUNAR PHASE ANALYZER</span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav" id="mainNav">
+      <a href="#overview">Overview</a>
+      <a href="#science">Science</a>
+      <a href="#machine-learning">Machine Learning</a>
+      <a href="#features">Features</a>
+      <a class="nav-cta" href="#access">Explore project ↗</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">ASTRONOMY · DATA SCIENCE · MACHINE LEARNING</p>
+        <h1>Understand the Moon.<br><em>Explore its patterns.</em></h1>
+        <p class="hero-text">An interactive lunar analysis project combining astronomical data, 3D visualization, and machine learning to explore the Moon's changing phases.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#overview">Discover the project <span>↗</span></a>
+          <a class="text-link" href="#machine-learning">How the model works <span>↓</span></a>
+        </div>
+        <div class="hero-note"><span class="status-dot"></span> A scientific visualization and analysis project</div>
+      </div>
+      <div class="moon-art" aria-label="Decorative illustration of the Moon">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="moon"></div>
+        <span class="star star-a">✦</span><span class="star star-b">·</span><span class="star star-c">✧</span>
+        <span class="moon-label">LUNAR<br>OBSERVATION / 01</span>
+      </div>
+    </section>
+
+    <section class="intro section-wrap" id="overview">
+      <div class="section-kicker">01 / PROJECT OVERVIEW</div>
+      <div class="intro-grid">
+        <h2>One Moon.<br><em>Many perspectives.</em></h2>
+        <div>
+          <p class="lead">Lunar Phase Analyzer is a project for exploring the relationship between lunar phase, illumination, and Earth–Moon distance.</p>
+          <p>It brings together astronomical data processing, interactive visualization, and machine learning in one place. The goal is to make lunar behavior easier to explore while keeping the scientific data and computational approach visible.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="science-section" id="science">
+      <div class="section-wrap">
+        <div class="section-kicker">02 / ASTRONOMICAL FOUNDATION</div>
+        <div class="section-heading">
+          <h2>Explore the <em>lunar system.</em></h2>
+          <p>Follow the quantities and patterns used to describe the Moon's appearance and motion.</p>
+        </div>
+        <div class="science-grid">
+          <article class="info-card">
+            <div class="card-index">A / 01</div><div class="phase-icon phase-new"></div>
+            <h3>Lunar Phase</h3><p>The observed illuminated shape of the Moon changes throughout its synodic cycle.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-index">A / 02</div><div class="phase-icon phase-quarter"></div>
+            <h3>Illumination</h3><p>The illuminated fraction describes how much of the visible lunar disk is lit by the Sun.</p>
+          </article>
+          <article class="info-card">
+            <div class="card-index">A / 03</div><div class="phase-icon phase-full"></div>
+            <h3>Earth–Moon Distance</h3><p>The Moon's distance varies along its orbit and can be examined alongside phase data.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ml-section section-wrap" id="machine-learning">
+      <div class="section-kicker">03 / COMPUTATIONAL APPROACH</div>
+      <div class="ml-layout">
+        <div>
+          <p class="eyebrow">DATA-DRIVEN ANALYSIS</p>
+          <h2>Machine learning<br><em>meets astronomy.</em></h2>
+          <p class="lead">Machine learning is an important part of Lunar Phase Analyzer—not just a visual add-on.</p>
+          <p>The project uses prepared astronomical records and engineered time-based features to estimate selected lunar quantities and classify lunar phase. Model outputs can be explored alongside the astronomical visualization.</p>
+        </div>
+        <div class="model-panel">
+          <div class="panel-top"><span>MODEL WORKFLOW</span><span>04 STEPS</span></div>
+          <div class="workflow">
+            <div><b>01</b><span><strong>Input data</strong><small>Astronomical records</small></span></div>
+            <div><b>02</b><span><strong>Feature engineering</strong><small>Cyclical time features</small></span></div>
+            <div><b>03</b><span><strong>Model inference</strong><small>Regression and classification</small></span></div>
+            <div><b>04</b><span><strong>Interpretation</strong><small>Predictions and visualization</small></span></div>
+          </div>
+          <p class="panel-foot">Conceptual workflow · Refer to the project implementation for model details.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section" id="features">
+      <div class="section-wrap">
+        <div class="section-kicker">04 / PROJECT COMPONENTS</div>
+        <div class="section-heading"><h2>Built to <em>explore.</em></h2><p>Different parts of the project support different ways of understanding lunar behavior.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card"><span>01</span><div class="feature-symbol">◐</div><h3>3D Moon Simulator</h3><p>Explore lunar appearance through an interactive 3D visualization.</p></article>
+          <article class="feature-card"><span>02</span><div class="feature-symbol">▦</div><h3>Lunar Calendar</h3><p>Browse dates and examine the corresponding lunar phase information.</p></article>
+          <article class="feature-card"><span>03</span><div class="feature-symbol">⌁</div><h3>Machine Learning</h3><p>Explore model predictions for lunar illumination, distance, and phase.</p></article>
+          <article class="feature-card"><span>04</span><div class="feature-symbol">⌗</div><h3>Astronomical Data</h3><p>Review the data and quantities used in the analysis.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="access-section section-wrap" id="access">
+      <div class="access-box">
+        <div>
+          <div class="section-kicker">05 / ACCESS THE PROJECT</div>
+          <h2>Continue your<br><em>exploration.</em></h2>
+          <p>Explore the source code or get the desktop application when a public release is available.</p>
+        </div>
+        <div class="access-actions">
+          <a class="button button-primary" href="https://github.com/nisrinaputrie-ship-it/lunar-phase-analyzer" target="_blank" rel="noopener">View GitHub repository ↗</a>
+          <a class="button button-outline" href="https://github.com/nisrinaputrie-ship-it/lunar-phase-analyzer/releases" target="_blank" rel="noopener">Desktop app releases ↗</a>
+          <p class="small-note">Online application link can be added here after the Python app is deployed to a compatible hosting service.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand" href="#home"><span class="brand-mark">☾</span><span>LUNAR PHASE ANALYZER</span></a>
+    <p>ASTRONOMY · DATA SCIENCE · MACHINE LEARNING</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
